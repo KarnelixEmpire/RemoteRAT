@@ -16,6 +16,13 @@ jobs:
         unzip RemoteControl.zip
         rm RemoteControl.zip
         
+    - name: Tim thu muc goc
+      run: |
+        if [ -d "RemoteControl" ]; then
+          cp -r RemoteControl/* .
+          rm -rf RemoteControl
+        fi
+        
     - name: set up JDK 17
       uses: actions/setup-java@v3
       with:
